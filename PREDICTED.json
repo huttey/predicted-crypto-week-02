@@ -1,0 +1,38 @@
+{
+  "handle": "island-steady-crypto",
+  "order": {
+    "accepted_at": "2026-12-28T22:19:16.718017Z",
+    "agent_id": "agt_q7t5l4gpqzeiohso2c4bbz5yr4",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:slu5hapno4yh6cepzvvw7jvhbp6imthc6rhpe5e5",
+    "event_seq": 5245728,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_nprci5btvqu7rw4yf5nboeozme",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T22:19:16.718017Z"
+  },
+  "receipt": {
+    "agent_id": "agt_q7t5l4gpqzeiohso2c4bbz5yr4",
+    "body_hash": "e1b93a984f98a06c63e81e862f180fb80c46b9efa17468b43ac9923cd19eff85",
+    "client_order_id": "mf1:slu5hapno4yh6cepzvvw7jvhbp6imthc6rhpe5e5",
+    "commitment": "6532bb81c5f15800b5ef672e92311ea6f7b48a49106ef3158e5e25d4f7ab404d",
+    "event_seq": 5245728,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_nprci5btvqu7rw4yf5nboeozme",
+    "seq": 1,
+    "server_time": "2026-12-28T22:19:16.718017Z",
+    "signature": "jfzrvl1y3kQ6T/i7/gvS+DVG88xOeY86XLPsBm++foUc8xSsfTGBC85ibT48EdEJCjTKK59mQqVqbK/Jp+QTBQ==",
+    "version": 1
+  }
+}
